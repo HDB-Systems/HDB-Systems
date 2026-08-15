@@ -35,7 +35,3 @@ Estamos prontos para impulsionar o seu projeto. Fale conosco:
 - 📍 **Localização:** Brasil
 
 ---
-
-<p align="center">
-  <i>Desenvolvemos internamente utilizando nossa própria infraestrutura (Forgejo). Nossos repositórios no GitHub funcionam como vitrine e espelho de nossos projetos abertos.</i>
-</p>
