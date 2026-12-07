@@ -22,7 +22,7 @@ Our client projects live in private repositories — but here is a sample of wha
 
 ## Partners
 
-UiPath · Automation Anywhere · Soroco · Smart Engines · Voximplant
+Automation Anywhere · Soroco · Smart Engines · Voximplant
 
 ## Find us
 
